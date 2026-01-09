@@ -1,6 +1,6 @@
 <!-- header -->
 <p align='center'>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=55d3bc&fontColor=0F1035&height=200&section=header&text=Welcome+to+HwaJin's+Github!👋&fontSize=40"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=55d3bc&fontColor=0F1035&height=200&section=header&text=👋Welcome+to+HwaJin's+Github!👋&fontSize=40"/>
   <img src="https://capsule-render.vercel.app/api?type=blur&color=0:74ebd5,100:acb6e5&height=150&section=header&text=bijou%20melody&fontSize=50&fontColor=04B4AE&animation=twinkling" />
 </p>
  
@@ -26,7 +26,7 @@
 <p align='center'>
   안녕하세요,<br>
   😸🫡믿음직한 개발자가 되기 위해 노력하는😸🫡<br>
-  <strong>신입 개발자 송화진입니다.</strong>
+  <strong>신입 개발자 송화진</strong>입니다.
 </p>
 
 <!-- 기술 스택 -->
